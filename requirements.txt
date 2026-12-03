@@ -1,0 +1,6 @@
+streamlit
+scipy>=1.9.0
+xgboost
+scikit-learn
+pandas
+numpy
